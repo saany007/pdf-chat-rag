@@ -1,0 +1,21 @@
+# secrets
+.env
+
+# generated data
+chroma_db/
+__pycache__/
+*.pyc
+
+# environments
+.venv/
+venv/
+
+# your own documents (keep the folder, not the files)
+docs/*
+!docs/.gitkeep
+
+# Windows download markers
+*:Zone.Identifier
+
+# logs
+*.log
